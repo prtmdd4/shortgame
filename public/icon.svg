@@ -1,6 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Short Game Master">
-  <rect width="512" height="512" rx="96" fill="#047857"/>
-  <circle cx="256" cy="300" r="72" fill="#ffffff"/>
-  <path d="M176 160h160v24H176z" fill="#ffffff"/>
-  <path d="M220 120h72v40h-72z" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Short Game Master app icon">
+  <rect width="512" height="512" rx="112" fill="#064e3b"/>
+  <circle cx="386" cy="360" r="58" fill="#f8fafc"/>
+  <circle cx="365" cy="342" r="6" fill="#d1d5db"/>
+  <circle cx="392" cy="338" r="6" fill="#d1d5db"/>
+  <circle cx="410" cy="362" r="6" fill="#d1d5db"/>
+  <circle cx="378" cy="382" r="6" fill="#d1d5db"/>
+  <path d="M106 340c74 57 185 61 284 15" fill="none" stroke="#a7f3d0" stroke-width="18" stroke-linecap="round"/>
+  <path d="M132 145h122c32 0 58 26 58 58v9H132z" fill="#f8fafc"/>
+  <path d="M132 212h210c18 0 32 14 32 32v10H132z" fill="#d1fae5"/>
+  <path d="M132 254h248c12 0 22 10 22 22v8H132z" fill="#f8fafc"/>
+  <path d="M134 145v139" stroke="#f8fafc" stroke-width="18" stroke-linecap="round"/>
+  <text x="255" y="278" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="118" font-weight="900" fill="#064e3b">SG</text>
+  <path d="M91 383h275" stroke="#34d399" stroke-width="22" stroke-linecap="round"/>
 </svg>
